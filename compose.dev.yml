@@ -21,7 +21,7 @@ services:
     ports: ["127.0.0.1:${RUSTFS_PORT:-9000}:9000"]
     volumes: [rustfs:/data]
   waha:
-    image: devlikeapro/waha:gows-2026.9.2@sha256:1ae3c6a994ee97e5039bf41103193d7bf9175f1a31db73ba89bdeed6277901bc
+    image: devlikeapro/waha:gows-2026.12.1@sha256:34b3b517ebf10e38e79a885913122c5f1e541cb9f51a7cd181d0f7869eb08d2e
     environment:
       WAHA_API_KEY: ${WAHA_API_KEY:?defina no .env.local}
     ports: ["127.0.0.1:${WAHA_PORT:-3001}:3000"]
